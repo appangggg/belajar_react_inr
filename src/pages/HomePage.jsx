@@ -9,9 +9,14 @@ function HomePage() {
             Konfigurasi Quiz mu!
           </h1>
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8"></div>
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+          {/* mapping data konfigurasi quiz */}
+        </div>
 
-        <Link to={"/quiz"} className="">
+        <Link
+          to={"/quiz"}
+          className="px-4 py-2 bg-blue-600 hover:bg-blue-500/90 rounded-md font-medium text-white"
+        >
           Mulai Quiz
         </Link>
       </div>
