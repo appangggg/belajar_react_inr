@@ -19,39 +19,6 @@ export const DIFFICULTIES = [
   },
 ];
 
-export const CATEGORIES = [
-  {
-    id: 9,
-    label: "General Knowledge",
-    desc: "Pengetahuan umum campuran",
-    emoji: "🧠",
-  },
-  {
-    id: 17,
-    label: "Science & Nature",
-    desc: "Sains dan alam",
-    emoji: "🔬",
-  },
-  {
-    id: 21,
-    label: "Sports",
-    desc: "Olahraga dunia",
-    emoji: "⚽",
-  },
-  {
-    id: 23,
-    label: "History",
-    desc: "Sejarah dunia",
-    emoji: "📜",
-  },
-  {
-    id: 11,
-    label: "Film",
-    desc: "Dunia perfilman",
-    emoji: "🎬",
-  },
-];
-
 export const QUESTION_COUNTS = [
   {
     id: 5,
